@@ -164,7 +164,7 @@ function App() {
               </a>
 
               <a
-                href="https://drive.google.com/file/d/1teeUBVKvCprJ4eyEDQ6ysFdbXMxBrz52/view?usp=drivesdk"
+                href="https://drive.google.com/file/d/1cidNk-ea-3Ez7HcXunPZ57wLw_OBxMI7/view?usp=drive_link"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex min-h-12 items-center justify-center gap-3 rounded-lg border border-white/10 px-6 py-3.5 text-sm font-semibold text-slate-300 transition hover:border-blue-400/50 hover:text-white sm:justify-start"
